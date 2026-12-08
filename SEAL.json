@@ -5,6 +5,7 @@
     "inputs/boundary-cohort.json": "cd0c6b4980817bc181186cd7413c59cce98b1c1e3acc8ef2f3ca44eab385ea8f",
     "inputs/replays.json": "762c7032cbebd99ad4568df4f8edd8e358a71cb3c40d45376ea8cdbbb70e40eb",
     "PROTOCOL.md": "4d5d3983a4c3cd1361a768018bda5ad8e056271ac46085b8297a4e17ff02d87a",
-    "SOURCE_LEDGER.md": "1ba996854ad130e226a5364b927cb6fc35639d82d6d4be2f6b281da67e8b00f5"
-  }
+    "SOURCE_LEDGER.md": "d5969fae67dce08c509e9b1b324328c9fd570e74f885aa123bb86bf261e02337"
+  },
+  "clerical_correction": "Corrected acquired chimera_index.cu line count from 288 to 250 before implementation or scoring."
 }
