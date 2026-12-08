@@ -1,0 +1,5 @@
+sources/
+analysis/
+public-release/
+__pycache__/
+.DS_Store
